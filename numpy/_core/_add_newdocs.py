@@ -3774,6 +3774,12 @@ _array_method_doc('copy', "order='C'",
         similar but have different default values for their order=
         arguments, and this function always passes sub-classes through.)
 
+    Returns
+    -------
+    arr : ndarray
+        A copy of the array with the same shape and dtype. If `a` is an
+        ndarray subclass, the copy retains its type.
+
     See also
     --------
     numpy.copy : Similar function with different default behavior
